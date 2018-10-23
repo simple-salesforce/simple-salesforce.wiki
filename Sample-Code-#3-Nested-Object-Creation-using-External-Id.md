@@ -3,7 +3,7 @@ Scenario: you want to create a child object that references it's parent (the nes
 The parent must exist, but does not have to be created at the same time as the child.
 
 ```
-parent_account = {'FirstName': 'Jane', 'LastName': 'Doe', 'RecordTypeId': '0121N000001DoI5QAK', 'External_Id__c': '1234'}
+parent_account = {'FirstName': 'Jane', 'LastName': 'Doe', 'External_Id__c': '1234'}
 acct = sf.Account.create(parent_account)
 print(acct) # OrderedDict([('id', '0014F00000DV5LmQAL'), ('success', True), ('errors', [])])
 ```
